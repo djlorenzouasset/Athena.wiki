@@ -2,8 +2,6 @@
 
 For edit the MtxCurrency (vbucks price), open the file [ShopModel.cs](https://github.com/djlorenzouasset/Athena/blob/main/Athena/Models/ShopModel.cs) and go to the class `Price` or `DynamicBundleInfo`:
 
-### **Price Class**
-
 Here you can change the prices where the number is `100`
 
 ```cs 
