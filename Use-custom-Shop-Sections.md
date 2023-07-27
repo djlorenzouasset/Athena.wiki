@@ -2,7 +2,7 @@
 
 You can use a custom Shop Section name in your ItemShop! By default the program use **Daily** and **Featured** sections, but how can you change the section name?
 
-If you're using [Neonite V2](https://github.com/NeoniteDev/NeoniteV2), you can go in the [fortnite-game.json](https://github.com/NeoniteDev/NeoniteV2/blob/main/managers/fortnite-game.js) file and change the `sectionDisplayName` with a custom one where the `sectionId` is **Featured** or **Daily**.
+If you're using [Neonite V2](https://github.com/NeoniteDev/NeoniteV2), you can go in the [fortnite-game.js](https://github.com/NeoniteDev/NeoniteV2/blob/main/managers/fortnite-game.js) file and change the `sectionDisplayName` with a custom one where the `sectionId` is **Featured** or **Daily**.
 
 Example:
 ```json
