@@ -1,4 +1,4 @@
-![AthenaLogo](.github/AthenaLogo.png)
+<img src="https://raw.githubusercontent.com/djlorenzouasset/Athena/main/.github/AthenaLogo.png" height=130 align="right">
 
 # General
 
