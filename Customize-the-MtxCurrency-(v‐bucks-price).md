@@ -26,7 +26,7 @@ You can do the same thing here for bundles.
 ```cs
 public class DynamicBundleInfo
 {
-    public int discountedBasePrice = 100; // here you can change the bundle price
+    public int discountedBasePrice = 100; // you can change here the in-game price
     public int regularBasePrice = 0;
     public int floorPrice = 100;
     public string currencyType = "MtxCurrency";
