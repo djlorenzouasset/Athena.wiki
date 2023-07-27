@@ -1,6 +1,6 @@
 ## How to customize the Fortnite Catalog
 
-### 1. Custom V-Bucks prices.
+### 1. Custom MtxCurrency (V-Bucks) price.
 
 For edit the MtxCurrency (vbucks price), open the file [ShopModel.cs](https://github.com/djlorenzouasset/Athena/blob/main/Athena/Models/ShopModel.cs) and go to the class `Price` or `DynamicBundleInfo`:
 
