@@ -1,5 +1,3 @@
-## How to customize the Fortnite Catalog
-
 ### 2. Change a bundle cosmetics with custom ones.
 
 For edit a bundle item (single item), open the file [ShopModel.cs](https://github.com/djlorenzouasset/Athena/blob/main/Athena/Models/ShopModel.cs) and go to the class `BundleRequirement`:
